@@ -1,0 +1,23 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 動画・大容量素材（Gitで管理しない）
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wav
+*.psd
+*.ai
+
+# 一時ファイル
+*.tmp
+~$*
+
+# 認証情報（YouTube API等）
+.env
+client_secret*.json
+token*.json
+credentials*.json
